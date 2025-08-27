@@ -1,0 +1,61 @@
+# PHP
+*.log
+*.tmp
+*.cache
+/vendor/
+composer.phar
+composer.lock
+
+# Database
+*.sql
+*.sqlite
+*.db
+
+# Configuration files with sensitive data
+config/database.php
+config/config.local.php
+.env
+
+# Uploads and user content
+uploads/
+files/
+images/user/
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+cache/
+
+# Node modules (if using any frontend build tools)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Installation files (after installation)
+install/
